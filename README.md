@@ -1,6 +1,7 @@
                                              **REFLECTION AND LINK**  
         Hannah Comfort Lutterodt  CS111_D
         Electricity Pre-Paid calculator
+        My python code can be accessed on main.py in github, open with VS code or Python.
 Here is the link to my Pre-paid calculator \- [https\://lovable.dev/preview/FZfC3RzsaBP4flt0PqV2Fdbcre3SAZlr](https://lovable.dev/preview/FZfC3RzsaBP4flt0PqV2Fdbcre3SAZlr) 
 
                                                         **TEST TABLE**
