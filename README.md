@@ -1,5 +1,6 @@
                                              **REFLECTION AND LINK**  
         Hannah Comfort Lutterodt  CS111_D
+        Electricity Pre-Paid calculator
 Here is the link to my Pre-paid calculator \- [https\://lovable.dev/preview/FZfC3RzsaBP4flt0PqV2Fdbcre3SAZlr](https://lovable.dev/preview/FZfC3RzsaBP4flt0PqV2Fdbcre3SAZlr) 
 
                                                         **TEST TABLE**
